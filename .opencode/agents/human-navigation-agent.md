@@ -16,6 +16,9 @@ permissions:
   - action: edit
     resource: "04-إنتاج-الفيديوهات-والهويات-والأصول/**"
     effect: allow
+  - action: edit
+    resource: "AGENTS.md"
+    effect: allow
   - action: shell
     resource: "*"
     effect: allow
@@ -60,6 +63,7 @@ permissions:
 - لا يغيّر صلاحيات.
 - لا يعيد كتابة محتوى تحريريًا بلا سبب تسمية/ربط.
 - لا يلمس `.opencode` ولا `opencode.json`.
+- يجوز تحرير `AGENTS.md` وحده بأمر مالك صريح فقط، ويُسجَّل كل تعديل في سجل تحديث البروتوكول/اللوحة.
 
 ## 4. المخرج
 - خريطة تسمية موثّقة وتقرير روابط مكسورة.
