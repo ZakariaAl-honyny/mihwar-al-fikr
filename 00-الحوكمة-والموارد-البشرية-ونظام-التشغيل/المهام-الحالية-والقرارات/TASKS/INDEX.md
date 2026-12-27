@@ -68,7 +68,7 @@ AWAITING_OWNER_APPROVAL → APPROVED_CLOSED (اعتماد المالك فقط)
 | `TASK-053` | رسالة بدء محادثة القناة وتسليم الفريق | `AWAITING_OWNER_APPROVAL` | `S` | `orchestrator` | `qa-agent` — موضعية | [`TASK-053.md`](TASK-053.md) |
 | `TASK-054` | منع العمل العشوائي: «الخطوة التالية» ونوع العيّنة | `NEEDS_QA` | `S` | `orchestrator` · `research-agent` | `qa-agent` — موضعية | [`TASK-054.md`](TASK-054.md) |
 | `MIHWAR-OPENCODE-MIGRATION-001` | ترحيل نظام المحتوى v2 إلى المشروع وفتح مشروع `V002` للإنتاج | `AWAITING_OWNER_APPROVAL` | `L` — 5 حزم | OpenCode — تنفيذ مباشر بأمر مالك | المالك — `qa-agent` غير مُشغَّل | [`MIHWAR-OPENCODE-MIGRATION-001.md`](MIHWAR-OPENCODE-MIGRATION-001.md) |
-| `OPS-001` | ترحيل ملفات منصات معلّقة (كانت بلا بطاقة) + تمكين `core.longpaths` محليًّا | `IN_PROGRESS` — بانتظار push | `S` — 4 ملفات نصية | `EMP-027` (`migration-agent`) — مراجعة وترحيل · بطاقة `EMP-001` | مراجعة ذاتية موثّقة في البطاقة — لا `qa-agent` | [`OPS-001.md`](OPS-001.md) |
+| `OPS-001` | ترحيل ملفات منصات معلّقة (كانت بلا بطاقة) + تمكين `core.longpaths` محليًّا | `CLOSED` — push 2026-12-27 | `S` — 4 ملفات نصية | `EMP-027` (`migration-agent`) — مراجعة وترحيل · بطاقة `EMP-001` | مراجعة ذاتية موثّقة في البطاقة — لا `qa-agent` | [`OPS-001.md`](OPS-001.md) |
 
 ---
 
